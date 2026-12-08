@@ -16,7 +16,7 @@ public class EnviarEquipe {
                   "teamKey": "OS-sem-dobra",
                   "lutadores": [
                     {
-                      "nome": "LUTADOR FOGO",
+                      "nome": "SARAH",
                       "elemento": "FOGO",
                       "habilidades": {
                         "FORCA": 100,
@@ -28,7 +28,7 @@ public class EnviarEquipe {
                       "ordemCombate": ["FORCA", "VELOCIDADE", "STAMINA"]
                     },
                     {
-                      "nome": "LUTADOR AGUA",
+                      "nome": "GABRIEL",
                       "elemento": "AGUA",
                       "habilidades": {
                         "FORCA": 50,
@@ -40,7 +40,7 @@ public class EnviarEquipe {
                       "ordemCombate": ["INTELIGENCIA", "STAMINA", "DOMINIO_TECNICA"]
                     },
                     {
-                      "nome": "LUTADOR TERRA",
+                      "nome": "MARCELO",
                       "elemento": "TERRA",
                       "habilidades": {
                         "FORCA": 85,

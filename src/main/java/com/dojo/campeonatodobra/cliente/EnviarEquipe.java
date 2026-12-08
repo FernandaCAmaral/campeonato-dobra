@@ -7,7 +7,7 @@ import java.net.http.HttpResponse;
 
 public class EnviarEquipe {
 
-    static final String ARENA = "https://qz489507-8080.brs.devtunnels.ms";
+    static final String ARENA = "https://quiver-value-subtype.ngrok-free.dev";
 
     public static void main(String[] args) throws Exception {
         String json = """
